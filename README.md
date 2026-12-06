@@ -2,7 +2,7 @@
 
 > **更新月日：1205**
 
-**[ 👉 点击此处：前往 WestData 官方注册地址](https://dub.sh/f95onUZ)**
+**[ 👉 点击此处：前往 WestData 官方注册地址](https://wd-gold.net/aff.php?aff=19122)**
 
 ### 📝 我的博客
 
@@ -17,8 +17,8 @@
 
 ### 📖 品牌介绍
 * **官方名称：** WestData（西部数据 / 西数）
-* **官网：** [WestData](https://wd-gold.net/aff.php?aff=13006)
-* **我的邀请码：** [https://dub.sh/f95onUZ](https://dub.sh/f95onUZ)
+* **官网：** [WestData](https://wd-gold.net/aff.php?aff=19122)
+* **我的邀请码：** [https://wd-gold.net/aff.php?aff=19122](https://wd-gold.net/aff.php?aff=19122)
 * **行业地位：** IEPL 专线，性价比极高，**1 块钱 10G**，比很多中转机场都要便宜。用的人不少，所以 IP 略有点脏，不过流媒体解锁**全绿**，不用担心。博主曾经用过，流媒体解锁稳定，适合喜欢不折腾直接用的。
 * **博客评测：** [［二线］WestData 西部数据 专线机场](https://travisblog.qzz.io/article/westdata-xibushuju-review)
 
@@ -58,7 +58,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 WestData 账号](https://dub.sh/f95onUZ)**
+1. **[点击这里注册 WestData 账号](https://wd-gold.net/aff.php?aff=19122)**
 2. 根据您的设备下载对应客户端（Trojan / Clash / Surge 等）。
 3. 导入订阅链接，享受极致专线体验！
 
