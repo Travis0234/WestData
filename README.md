@@ -49,7 +49,9 @@
 
 #### 2. 节点链路分析
 
-![节点分析](images/westdata-node.jpg)
+![节点分析](images/westdata-node.png)
+
+拓扑图来源：毒药
 
 ---
 
