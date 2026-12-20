@@ -10,8 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** WestData（西部数据 / 西数）
-* **官网：** [WestData](https://wd-gold.net/aff.php?aff=19122)
-* **我的邀请码：** [https://wd-gold.net/aff.php?aff=19122](https://wd-gold.net/aff.php?aff=19122)
+* **官网：** [官网](https://wd-gold.net/aff.php?aff=19122)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/westdata)
+* **备用链接：** [备用链接](https://wd-gold.net/aff.php?aff=19122)
 * **行业地位：** IEPL 专线，性价比极高，**1 块钱 10G**，比很多中转机场都要便宜。用的人不少，所以 IP 略有点脏，不过流媒体解锁**全绿**，不用担心。博主曾经用过，流媒体解锁稳定，适合喜欢不折腾直接用的。
 * 🎁 最新优惠码与测速见博客评测：[［二线］WestData 西部数据 专线机场](https://travisblog.qzz.io/article/westdata-xibushuju-review)
 
